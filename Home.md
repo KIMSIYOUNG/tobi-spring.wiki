@@ -2,3 +2,5 @@
 [개인 블로그](https://velog.io/@kyle/series/%ED%86%A0%EB%B9%84%EC%9D%98-%EC%8A%A4%ED%94%84%EB%A7%81)에도 포스팅중이니 편한곳에서 보세요!
 
 - [8장 스프링이 해결하고자 했던 문제 그리고 스프링의 철학](https://github.com/KIMSIYOUNG/tobi-spring/wiki/8%EC%9E%A5---%EC%8A%A4%ED%94%84%EB%A7%81%EC%9D%B4-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B3%A0%EC%9E%90-%ED%96%88%EB%8D%98-%EB%AC%B8%EC%A0%9C%EC%99%80-%EC%B2%A0%ED%95%99)
+
+- [1장 객체지향 그리고 스프링](https://github.com/KIMSIYOUNG/tobi-spring/wiki/1%EC%9E%A5)
