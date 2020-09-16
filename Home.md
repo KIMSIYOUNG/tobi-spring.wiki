@@ -6,3 +6,5 @@
 - [1장 객체지향 그리고 스프링](https://github.com/KIMSIYOUNG/tobi-spring/wiki/1%EC%9E%A5)
 
 - [2장 테스트](https://github.com/KIMSIYOUNG/tobi-spring/wiki/2%EC%9E%A5)
+
+- [3장 템플릿과 콜백 패턴](https://github.com/KIMSIYOUNG/tobi-spring/wiki/3%EC%9E%A5-%ED%85%9C%ED%94%8C%EB%A6%BF%EA%B3%BC-%EC%BD%9C%EB%B0%B1)
