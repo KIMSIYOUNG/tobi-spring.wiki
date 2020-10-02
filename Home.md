@@ -11,6 +11,6 @@
 
 - [5장 스프링의 PSA](https://github.com/KIMSIYOUNG/tobi-spring/wiki/5%EC%9E%A5) 
 
-- [6장 스프링의 PSA](https://github.com/KIMSIYOUNG/tobi-spring/wiki/5%EC%9E%A5) 
+- [6장 스프링의 AOP](https://github.com/KIMSIYOUNG/tobi-spring/wiki/6%EC%9E%A5) 
 
 - [8장 스프링이 해결하고자 했던 문제 그리고 스프링의 철학](https://github.com/KIMSIYOUNG/tobi-spring/wiki/8%EC%9E%A5---%EC%8A%A4%ED%94%84%EB%A7%81%EC%9D%B4-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B3%A0%EC%9E%90-%ED%96%88%EB%8D%98-%EB%AC%B8%EC%A0%9C%EC%99%80-%EC%B2%A0%ED%95%99)
